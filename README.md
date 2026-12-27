@@ -1,6 +1,6 @@
 # RuangBaca - Portal Baca Artikel
 
-**Nama:** [isi] | **NIM:** [isi] | **Kelas:** [isi] | **Mata Kuliah:** Pemrograman Web
+**Nama:** Alvin Al Aziz | **NIM:** 312510044 | **Kelas:** I252A | **Mata Kuliah:** Pemrograman Web
 
 ## Deskripsi
 
@@ -62,69 +62,3 @@ Untuk mengubah tampilan, build ulang CSS: `npm i tailwindcss @tailwindcss/cli` l
 
 - Demo: [isi link hosting]
 - Video YouTube: [isi link]
-
-## Screenshot
-
-### Beranda
-
-![Beranda](screenshots/01-beranda.png)
-
-### Pencarian dan filter kategori
-
-![Pencarian dan filter kategori](screenshots/02-pencarian.png)
-
-### Pagination halaman 2
-
-![Pagination halaman 2](screenshots/03-pagination.png)
-
-### Membaca artikel
-
-![Membaca artikel](screenshots/04-baca.png)
-
-### Daftar akun
-
-![Daftar akun](screenshots/05-daftar.png)
-
-### Login
-
-![Login](screenshots/06-login.png)
-
-### Beranda setelah login sebagai user
-
-![Beranda setelah login sebagai user](screenshots/07-user.png)
-
-### User ditolak di halaman admin
-
-![User ditolak di halaman admin](screenshots/08-akses-ditolak.png)
-
-### Kelola artikel (Read)
-
-![Kelola artikel (Read)](screenshots/09-admin.png)
-
-### Form tambah (Create)
-
-![Form tambah (Create)](screenshots/10-tambah.png)
-
-### Hasil tambah
-
-![Hasil tambah](screenshots/11-hasil-tambah.png)
-
-### Form ubah (Update)
-
-![Form ubah (Update)](screenshots/12-ubah.png)
-
-### Hasil ubah
-
-![Hasil ubah](screenshots/13-hasil-ubah.png)
-
-### Konfirmasi hapus (Delete)
-
-![Konfirmasi hapus (Delete)](screenshots/14-hapus.png)
-
-### Hasil hapus
-
-![Hasil hapus](screenshots/15-hasil-hapus.png)
-
-### Tampilan mobile
-
-![Tampilan mobile](screenshots/16-mobile.png)
