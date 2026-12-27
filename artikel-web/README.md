@@ -1,6 +1,6 @@
 # RuangBaca - Portal Baca Artikel
 
-**Nama:** [isi] | **NIM:** [isi] | **Kelas:** [isi] | **Mata Kuliah:** Pemrograman Web
+**Nama:** Alvin Al Aziz | **NIM:** 312510044 | **Kelas:** I252A | **Mata Kuliah:** Pemrograman Web
 
 ## Deskripsi
 
@@ -60,7 +60,6 @@ Untuk mengubah tampilan, build ulang CSS: `npm i tailwindcss @tailwindcss/cli` l
 
 ## Tautan
 
-- Demo: [isi link hosting]
 - Video YouTube: [isi link]
 
 ## Screenshot
