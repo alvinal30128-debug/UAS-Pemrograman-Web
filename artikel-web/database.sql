@@ -1,0 +1,15 @@
+CREATE DATABASE IF NOT EXISTS db_artikel;
+USE db_artikel;
+CREATE TABLE users (id INT AUTO_INCREMENT PRIMARY KEY, username VARCHAR(30) UNIQUE NOT NULL, password VARCHAR(255) NOT NULL, role ENUM('admin','user') NOT NULL DEFAULT 'user');
+CREATE TABLE artikel (id INT AUTO_INCREMENT PRIMARY KEY, judul VARCHAR(150) NOT NULL, kategori VARCHAR(50) NOT NULL, isi TEXT NOT NULL, dibuat TIMESTAMP DEFAULT CURRENT_TIMESTAMP);
+INSERT INTO users(username,password,role) VALUES('admin','$2y$10$opcFTMui8ZWbHXnY/pRa6ucLcUcLz2yHkkNQD6H/7pNerLtO5gOZ6','admin');
+INSERT INTO users(username,password,role) VALUES('user','$2y$10$EgWly9g3XA2Y8k6I/rrfo.Wnod/azQ8BBOBudpt5gCiIAngSPzQOK','user');
+INSERT INTO artikel(judul,kategori,isi) VALUES('Mengenal HTML','Teknologi','HTML adalah bahasa markup untuk menyusun struktur halaman web.');
+INSERT INTO artikel(judul,kategori,isi) VALUES('Dasar CSS','Teknologi','CSS mengatur warna, tata letak, dan tampilan halaman web.');
+INSERT INTO artikel(judul,kategori,isi) VALUES('Apa itu OOP?','Pemrograman','OOP menyusun program dalam class dan object agar mudah dirawat.');
+INSERT INTO artikel(judul,kategori,isi) VALUES('Konsep Modular','Pemrograman','Modular memecah aplikasi menjadi bagian kecil sesuai fungsinya.');
+INSERT INTO artikel(judul,kategori,isi) VALUES('Routing pada PHP','Pemrograman','Routing memetakan URL ke modul yang tepat lewat satu pintu masuk.');
+INSERT INTO artikel(judul,kategori,isi) VALUES('Tips Belajar Efektif','Pendidikan','Belajar sedikit tetapi rutin lebih mudah diingat daripada sekaligus.');
+INSERT INTO artikel(judul,kategori,isi) VALUES('Manfaat Membaca','Pendidikan','Membaca menambah kosakata dan memperluas wawasan.');
+INSERT INTO artikel(judul,kategori,isi) VALUES('Menjaga Kesehatan Mata','Kesehatan','Istirahatkan mata secara berkala saat lama menatap layar.');
+INSERT INTO artikel(judul,kategori,isi) VALUES('Pentingnya Tidur','Kesehatan','Tidur cukup membantu konsentrasi dan daya ingat.');

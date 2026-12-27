@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@layer components {
+  .card { @apply block rounded-xl bg-white p-5 shadow-sm; }
+  .input { @apply w-full rounded-lg border border-slate-300 bg-white px-3 py-2; }
+  .btn { @apply cursor-pointer rounded-lg bg-indigo-700 px-4 py-2 font-medium text-white; }
+  .link { @apply text-indigo-700 underline; }
+  .tag { @apply rounded-full bg-indigo-100 px-3 py-1 text-xs text-indigo-800; }
+  .title { @apply mb-3 text-2xl font-bold; }
+}
