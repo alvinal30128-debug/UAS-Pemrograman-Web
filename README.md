@@ -60,5 +60,4 @@ Untuk mengubah tampilan, build ulang CSS: `npm i tailwindcss @tailwindcss/cli` l
 
 ## Tautan
 
-- Demo: [isi link hosting]
 - Video YouTube: [isi link]
