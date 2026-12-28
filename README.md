@@ -60,4 +60,4 @@ Untuk mengubah tampilan, build ulang CSS: `npm i tailwindcss @tailwindcss/cli` l
 
 ## Tautan
 
-- Video YouTube: [isi link]
+- Video YouTube: https://youtu.be/DgSkS-E2YZM 
